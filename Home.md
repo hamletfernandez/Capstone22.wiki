@@ -14,4 +14,5 @@
 ## Past Challenges
 
 ## Resources
+https://stackoverflow.com/questions/69444225/how-do-i-deploy-to-heroku-using-vite
 
